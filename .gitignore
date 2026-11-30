@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+kaggle*.json
+*.pem
+*.key
+
+# Data and large artifacts
+face_mask_data/
+face-mask-12k-images-dataset.zip
+*.zip
+
+# Gradio
+.gradio/
+flagged/
+
+# Logs/temp
+*.log
+tmp/
+temp/
